@@ -2,7 +2,7 @@
 
 ---
 
-# 🌐 PixelGenesis — Decentralized Identity MVP
+# 🌐 PixelGenesis — Decentralized Identity 
 
 A lightweight, fully local, privacy-first decentralized identity (DID) platform built with **Flask**, featuring **Ed25519 DIDs**, **Selective Disclosure**, **Predicate Proofs**, **AES-256 Encrypted File Sharing**, **Shamir Secret Recovery**, and **IPFS-style storage simulation** — all without paid APIs.
 
