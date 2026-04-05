@@ -217,11 +217,4 @@ gunicorn
 
 MIT License — Free to use, modify, and distribute.
 
----
-
-## 👨‍💻 Author
-
-**MD Shish**
-GitHub: [https://github.com/MDShish](https://github.com/MDShish)
-
 
