@@ -1,4 +1,4 @@
-# pixelgenesis-mvp
+# pixelgenesis
 
 ---
 
@@ -216,5 +216,8 @@ gunicorn
 ## 📄 License
 
 MIT License — Free to use, modify, and distribute.
+
+## Author
+Mohammad Ifham Gulzar
 
 
